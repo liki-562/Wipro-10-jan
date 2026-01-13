@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36811.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bank account with inheritence", "Bank account with inheritence\Bank account with inheritence.csproj", "{2659F975-5F35-44A9-9FC2-83950E3A09BB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankAudit", "BankAudit\BankAudit.csproj", "{B917D6FC-0DE2-4938-AEEA-60A59A48F961}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2659F975-5F35-44A9-9FC2-83950E3A09BB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2659F975-5F35-44A9-9FC2-83950E3A09BB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2659F975-5F35-44A9-9FC2-83950E3A09BB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2659F975-5F35-44A9-9FC2-83950E3A09BB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B917D6FC-0DE2-4938-AEEA-60A59A48F961}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B917D6FC-0DE2-4938-AEEA-60A59A48F961}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B917D6FC-0DE2-4938-AEEA-60A59A48F961}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B917D6FC-0DE2-4938-AEEA-60A59A48F961}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1B5D81F8-69B5-464F-B720-77B4990C9F10}
+	EndGlobalSection
+EndGlobal
